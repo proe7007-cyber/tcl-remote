@@ -1,0 +1,15 @@
+name: tcl_remote
+publish_to: none
+version: 1.0.0+1
+environment:
+  sdk: ^3.5.0
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  shared_preferences: ^2.3.0
+  speech_to_text: ^7.0.0
+  audioplayers: ^6.1.0
+flutter:
+  uses-material-design: true
